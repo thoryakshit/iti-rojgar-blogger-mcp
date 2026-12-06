@@ -9,7 +9,8 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "latest",
+    "agents": "latest",
+    "@modelcontextprotocol/server": "2.4.0",
     "zod": "latest"
   },
   "devDependencies": {
